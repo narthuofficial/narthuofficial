@@ -1,0 +1,6 @@
+{
+  "name": "Slapins Hot Rod Concept — 3D Automotive Viewer",
+  "description": "Interactive 3D CAD showcase and studio viewer recreating the Jans Slapins modernized faceted hot rod concept.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
